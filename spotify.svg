@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="120" viewBox="0 0 400 120">
+<defs><clipPath id="r"><rect x="16" y="16" width="88" height="88" rx="8"/></clipPath></defs>
+<rect width="400" height="120" rx="12" fill="#011627" stroke="#1DB954" stroke-opacity="0.4"/>
+<image href="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQIA7ADsAAD/2wBDAAMCAgMCAgMDAwMEAwMEBQgFBQQEBQoHBwYIDAoMDAsKCwsNDhIQDQ4RDgsLEBYQERMUFRUVDA8XGBYUGBIUFRT/2wBDAQMEBAUEBQkFBQkUDQsNFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBT/wAARCABAAEADAREAAhEBAxEB/8QAHAAAAQUBAQEAAAAAAAAAAAAAAwQBBQcCBgAI/8QALhAAAQMCBAUDAgcAAAAAAAAAAQIDABEEIQUxEgZREwdBYXGBFCIVIzJCcpHB/8QAGgEAAwEBAQEAAAAAAAAAAAAAAgABAwQFBv/EACwRAAICAQMCBAQHAAAAAAAAAAABAhEDMQQhBUESYYEyUXETFCNSkaHB8PH/2gAMAwEAAhEDEQA/APvcw2e8DUKmQNGCmIViLM9jeX3Sl9HYGl1+pVtapQ4LPhPP0kZrj5kq+PbX0EmSIpk1mNKNAUoQB6CuNBoPQCK0N87/ABZfMUKbiBYEjbKFqNQESAtE/SsM4TxTJQ2YWMJA0QXFGe5LkuWuHPL63srR0FCi+cCDrgAT8+JG0tTqwY8speLEm2vgNw7nVtxDkVnmFrct3jTzYPWaWFBR0OPORO+Q8+J4csoNVQtXjKZIA4mU0TAYgxCOjTKecOZRAuGkFhopLuZxpnHB/G7i7dSm2LhhIQSkKS4ilCnHUVrUeszbpn0+12sdztY12bv5/wCaE52tubbdcBhKbdy5aD7lsgUSFBVNwHsaSx0D6pHI4Rc+a4v00LCVj5hHzoNQrKEJ1poYmiJ9JieexlqwjYpCZ1eETVIhM7yixzxhLN/Zs3jaTuSl5Fdp5jkfaSk9TtwZcmB+LHJp+RVPaGzYyq/tSw2tCrjrBxbiypSjSorX+MGOh9d1aTyYZX2p/wB/UuTdUaQz4syVc4loC4axDRMpcoTE4aPKXrEqQmeUT5iaoSLP5ia8xE2WhVnbe32HLySkqTcPDXGlHP8AIEND6vqErjNeS/gtEKhnyoy10ERQAqqYNhEupdIRxowXcNYh0AWsc5DRI4HjvjmzylN/buXb1q6wlAR0CQpS1afpx8+0GUqPc2m0clDI1abOR7LtBV8XjcPrDjTj/SeWVgEK6dU8q4yQ9tntdX4wcLul+1lv9X1h2fH0YU7XzJYSQyDVWsQWS6jWEzjQByo0kNkJXHCCaxNUiuO4/bRfF9z9bYXjdteFIQ43cbum5TQkpxBpymUo3ye9suovaw+nKNrsKO3XALnBLFw5eX6cxzG4CUKWy10mWWxo22kkmnMk1MJcKguo9R+9UMcIeGEfVtvVtnZFysTxaHRU4ypAthgdoxwhGMnZKYeKxOYE4TE1iJHFJJoofMhsvISrwOGkE1QJaqAkAqPIRCGt3yhYKrRTiR+0qpX+pRkrWovTeNb6/h32jx1T90I53F/mGcu2nEFAsC0o6OB0mnxEBQd+4//Z" x="16" y="16" width="88" height="88" clip-path="url(#r)"/>
+<g font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif">
+<text x="120" y="36" fill="#1DB954" font-size="12" font-weight="600">⏮ Último escuchado</text>
+<text x="120" y="60" fill="#ffffff" font-size="16" font-weight="700">Lunes</text>
+<text x="120" y="80" fill="#a8b2c1" font-size="13">Surfistas Del Sistema</text>
+</g>
+
+</svg>
